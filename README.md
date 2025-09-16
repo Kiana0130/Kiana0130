@@ -1,4 +1,4 @@
-# Hi there 👋, I'm Kiana  
+# Hi there 👋, I'm Ariel  
 
 🎓 Computer Science Student | 💻 Web & Cyber Enthusiast
 
