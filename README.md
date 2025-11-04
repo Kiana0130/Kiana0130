@@ -28,6 +28,7 @@
 
 ## 🌐 Let's Connect!
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:aariil1357@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=flat&logo=whatsapp&logoColor=white)](https://wa.me/082311913613)
 
 ---
 ✨ *“Keep learning, keep building, keep sharing.”* ✨
